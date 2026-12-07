@@ -68,6 +68,7 @@ Here are some ideas to get you started:
 <h3 align="left">⚡ Recent Activity:</h3>
 
 <!--START_SECTION:activity-->
+1. ❗ Opened issue [#13](https://github.com/vornoff/neogeo-launcher/issues/13) in [vornoff/neogeo-launcher](https://github.com/vornoff/neogeo-launcher)
 <!--END_SECTION:activity-->
 
 <h3 align="left">📊 GitHub Metrics:</h3>
